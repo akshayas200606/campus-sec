@@ -1,0 +1,7 @@
+Dec 10 09:58:01 server sshd[901]: Accepted password for admin from 192.168.56.30 port 50122 ssh2
+Dec 10 10:02:11 server sshd[911]: Failed password for root from 192.168.56.10 port 40110 ssh2
+Dec 10 10:02:13 server sshd[912]: Failed password for admin from 192.168.56.10 port 40112 ssh2
+Dec 10 10:02:15 server sshd[913]: Failed password for admin from 192.168.56.10 port 40114 ssh2
+Dec 10 10:02:18 server sshd[914]: Failed password for admin from 192.168.56.10 port 40116 ssh2
+Dec 10 10:02:20 server sshd[915]: Failed password for admin from 192.168.56.10 port 40118 ssh2
+Dec 10 10:02:27 server sshd[916]: Accepted password for admin from 192.168.56.10 port 40120 ssh2
